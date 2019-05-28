@@ -13,3 +13,7 @@
 [Firebase](https://firebase.google.com/)
 
 [ML Kit](https://firebase.google.com/docs/ml-kit)
+
+[ToS vs EULA vs SLA](https://www.termsfeed.com/blog/what-pick-saas-eula-sla-tos/)
+
+[Do we actually need an EULA?](https://opensource.stackexchange.com/questions/2865/does-open-source-software-need-an-eula-to-protect-the-developer)
