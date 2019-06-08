@@ -30,3 +30,7 @@
 
 This looks so perfect I think we should use it and maybe just leave Diabeats as a desktop app
 [TF Probability STS](https://medium.com/tensorflow/structural-time-series-modeling-in-tensorflow-probability-344edac24083)
+
+[TF Probability](https://www.tensorflow.org/probability/overview)
+
+[Get started with TF lite](https://www.tensorflow.org/lite/guide/get_started)
