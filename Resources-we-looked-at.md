@@ -20,3 +20,13 @@
 
 ### 29-May-2019
 [Wix logo generator](https://www.wix.com/logo/maker)
+
+### 8-Jun-2019
+[Tensorflow Lite for Android](https://youtu.be/JnhW5tQ_7Vo)
+
+[Is time series supported on tf lite?](https://github.com/Microsoft/MMdnn/wiki/Deploy-your-TensorFlow-Lite-Model-in-Android)
+
+[Supported operations TF lite](https://www.tensorflow.org/lite/guide/ops_compatibility)
+
+This looks so perfect I think we should use it and maybe just leave Diabeats as a desktop app
+[TF Probability STS](https://medium.com/tensorflow/structural-time-series-modeling-in-tensorflow-probability-344edac24083)
