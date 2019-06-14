@@ -34,3 +34,8 @@ This looks so perfect I think we should use it and maybe just leave Diabeats as 
 [TF Probability](https://www.tensorflow.org/probability/overview)
 
 [Get started with TF lite](https://www.tensorflow.org/lite/guide/get_started)
+
+### 13-Jun-2019
+[TensorFlow Tutorials on YouTube](https://www.youtube.com/playlist?list=PL9Hr9sNUjfsmEu1ZniY0XpHSzl5uihcXZ)
+
+[Coursera Intro to TF](https://www.coursera.org/learn/introduction-tensorflow)
