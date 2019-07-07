@@ -1,0 +1,75 @@
+# 2019
+## May
+### 19-May-2019
+[Fragmented ML on Android](https://podcasts.google.com/?feed=aHR0cHM6Ly9mcmFnbWVudGVkcG9kY2FzdC5jb20vZmVlZC8&episode=aHR0cHM6Ly9mcmFnbWVudGVkcG9kY2FzdC5jb20vP3A9NTMw)
+
+### 28-May-2019
+[Kotlin for Machine Learning - Reddit](https://www.reddit.com/r/Kotlin/comments/8w2fld/kotlin_for_machine_learning/)
+
+[Deep Learning 4 Java](https://deeplearning4j.org/)
+
+[Possible to have straight TF on android app, you just have to train on desktop](https://medium.com/@elye.project/applying-tensorflow-in-android-in-4-steps-to-recognize-superhero-f224597eb055)
+
+[Firebase](https://firebase.google.com/)
+
+[ML Kit](https://firebase.google.com/docs/ml-kit)
+
+[ToS vs EULA vs SLA](https://www.termsfeed.com/blog/what-pick-saas-eula-sla-tos/)
+
+[Do we actually need an EULA?](https://opensource.stackexchange.com/questions/2865/does-open-source-software-need-an-eula-to-protect-the-developer)
+
+### 29-May-2019
+[Wix logo generator](https://www.wix.com/logo/maker)
+
+### 8-Jun-2019
+[Tensorflow Lite for Android](https://youtu.be/JnhW5tQ_7Vo)
+
+[Is time series supported on tf lite?](https://github.com/Microsoft/MMdnn/wiki/Deploy-your-TensorFlow-Lite-Model-in-Android)
+
+[Supported operations TF lite](https://www.tensorflow.org/lite/guide/ops_compatibility)
+
+This looks so perfect I think we should use it and maybe just leave Diabeats as a desktop app
+[TF Probability STS](https://medium.com/tensorflow/structural-time-series-modeling-in-tensorflow-probability-344edac24083)
+
+[TF Probability](https://www.tensorflow.org/probability/overview)
+
+[Get started with TF lite](https://www.tensorflow.org/lite/guide/get_started)
+
+### 13-Jun-2019
+[TensorFlow Tutorials on YouTube](https://www.youtube.com/playlist?list=PL9Hr9sNUjfsmEu1ZniY0XpHSzl5uihcXZ)
+
+[Coursera Intro to TF](https://www.coursera.org/learn/introduction-tensorflow)
+
+### 6-Jul-2019
+#### Ethan Hansen
+Finished Coursera Intro to TF
+
+[Edited this to use my BG data](https://github.com/tensorflow/probability/blob/master/tensorflow_probability/examples/jupyter_notebooks/Structural_Time_Series_Modeling_Case_Studies_Atmospheric_CO2_and_Electricity_Demand.ipynb)
+
+[Edited jupyter notebook in colab, minimal success](https://colab.research.google.com/drive/1UrKOlIZ46uekVuCCBUIAscsJgJmApNUS)
+
+A while back I decided to use [Tidepool](https://www.tidepool.org/) to upload and download bg data to and from
+
+It's super easy to download the data from Tidepool: [Instructions](https://support.tidepool.org/article/37-export-your-account-data)
+
+However, Tidepool exports as a .json file, and I just wanted to have a list of float values, so I translated the .json to a .csv file with [this](http://convertcsv.com/json-to-csv.htm)
+
+Then I downloaded that and made this quick Python script to output just the BG values
+```
+import csv
+
+with open('values.csv') as file:
+    csv_reader = csv.reader(file, delimiter=',')
+    csv_list = list(csv_reader)
+    row = 1
+    while row < 5000:
+        value = float(csv_list[row][8])
+        print("%f,"%value, end='')
+        row += 1
+```
+
+Thanks to [this](https://stackoverflow.com/questions/32038776/csv-reader-object-is-not-subscriptable) and [this](https://www.afternerd.com/blog/how-to-print-without-a-newline-in-python/) for help with that script
+
+Finally, I looked through all of [this](https://www.tensorflow.org/probability/api_docs/python/tfp/sts) seeing if I can understand any of them after having some hands-on experience
+
+What I still need to do: deal with jumps in data by splitting into multiple data sets, then figure out how to train the same model in tf with multiple data sets
