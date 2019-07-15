@@ -73,3 +73,10 @@ Thanks to [this](https://stackoverflow.com/questions/32038776/csv-reader-object-
 Finally, I looked through all of [this](https://www.tensorflow.org/probability/api_docs/python/tfp/sts) seeing if I can understand any of them after having some hands-on experience
 
 What I still need to do: deal with jumps in data by splitting into multiple data sets, then figure out how to train the same model in tf with multiple data sets
+
+### 14-Jul-2019
+#### Ethan Hansen
+
+First: find a way to detect big jumps in the dataset to split into multiple datasets. For now, I'm going to use a set heuristic detecting basically the acceleration of the data. For example, if the delta between one number and the next is -2, and the next delta is +17, that's an issue. However, if the delta between one number and the next is -2 and the next is -6, that makes sense. So if the absolute value of the change in the delta is under 10, I think that's okay.
+
+I was able to successfully find places where the data didn't jump, but the runs were a smaller and further apart than I thought they would be. In a database of 14782 blood glucose readings, there were 2671 jumps in the data, and in between those jumps there were 430 'runs' of > 6 blood glucose values in a row. That significantly reduces the amount of usable data. I then tried to fill in the smaller holes in the data ( < 1 hour ) using just linear interpolation. However, I ran into issues with the interpolated data not saving to the list of data. Not sure what is going on there.
