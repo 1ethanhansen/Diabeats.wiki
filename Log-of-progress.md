@@ -94,3 +94,9 @@ SNTD: At the bottom of [this page](https://keras.io/getting-started/sequential-m
 Today I started trying to make an LSTM model to classify 30 minutes in the future. For now I am still trying to classify because that is an easier task than predicting the actual value. The first sub-task was reverse-engineering another classification LSTM. That was easier said than done because most LSTM classifiers are used to classify texts like the IMDB dataset. However, it turns out [the guide](https://keras.io/getting-started/sequential-model-guide/) I linked to previously was pretty close to what I wanted, I just had to figure out that I needed to change it from binary to multi-class, and once I did that I needed to change the loss. There were other errors to figure out, but now it is "working" in that it gives no errors. It does, however only have an accuracy of ~69% because no matter what the data is, it always predicts the exact same thing. You can see this in the test the model section when we `model.predict()`. At this point I am exhausted and need to sleep, so that sounds like a problem for future me.
 
 SNTD: I will need to poke around to find ways to make it actually work. I also would like to try out the 1-d convolutions.
+
+### 8-Oct-2019
+#### Ethan Hansen
+I'll be honest, I got stuck, which is why there weren't updates for a while. So I asked what I was doing wrong, [so I asked Reddit](https://www.reddit.com/r/MLQuestions/comments/deu9dy/triclass_classification_with_lstm_kerastf/?utm_source=share&utm_medium=web2x). The first answer worked perfectly, so I'm glad I asked. The accuracy isn't great, only about 82%, so I will work on getting that higher by playing with some values and the architecture of the LSTM model.
+
+SNTD: Increase accuracy of LSTM. Try 1-d convolutions on the data.
